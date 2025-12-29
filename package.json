@@ -2,17 +2,17 @@
   "name": "portfolio-using-tailwind-and-react",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://github.com/pawanr-ab/Portfolio-using-tailwind-and-react",
+  "homepage": "https://pawanr-ab.github.io/Portfolio-using-tailwind-and-react",
   "type": "module",
-  "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "lint": "eslint .",
-  "preview": "vite preview",
 
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
   "dependencies": {
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
